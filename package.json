@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "lint": "eslint ."
-  },
+"scripts": {
+  "lint": "eslint .",
+  "build": "tsc",
+  "typecheck": "tsc --noEmit"
+}, 
   "keywords": [],
   "author": "",
   "license": "ISC",
