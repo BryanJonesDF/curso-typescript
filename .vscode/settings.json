@@ -3,5 +3,8 @@
     "typescript": "npx tsx"
   },
   "code-runner.clearPreviousOutput": true,
-  "code-runner.saveFileBeforeRun": true
+  "code-runner.saveFileBeforeRun": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  }
 }
